@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-11-27",
- "build": "2026-11-27",
+ "updated": "2026-11-28",
+ "build": "2026-11-28",
  "endpoint": "https://playriftbound.com/api/gql",
  "operations": {
   "GetCompeteTournamentForRiftboundPlayer": {
