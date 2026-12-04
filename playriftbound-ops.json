@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": "2026-12-03",
- "build": "2026-12-03",
+ "updated": "2026-12-04",
+ "build": "2026-12-04",
  "endpoint": "https://playriftbound.com/api/gql",
  "operations": {
   "GetCompeteTournamentForRiftboundPlayer": {
-   "id": "1b08e4babe3601a54a0ad3ce6915ca78371938a6d6a9b9e98e9be9e7529043e6",
+   "id": "8e2ea589083e8d44d76670224074d45fa5ad562dc209cb757786b256e84aa191",
    "kind": "query"
   },
   "SubmitGameResults": {
