@@ -20874,6 +20874,55 @@
 "unreleased":false
 },
 {
+"id":"sfd-054a-221",
+"name":"Jax - Unmatched (Alternate Art)",
+"riftbound_id":"sfd-054a-221",
+"public_code":"SFD-054a/221",
+"collector_number":54,
+"attributes":{
+"energy":5,
+"might":5,
+"power":1,
+"might_bonus":null
+},
+"classification":{
+"type":"Unit",
+"supertype":"Champion",
+"rarity":"Showcase",
+"domain":[
+"Calm"
+]
+},
+"text":{
+"rich":"<p>[Deflect] (Opponents must pay :rb_rune_rainbow: to choose me with a spell or ability.)<br />Each Equipment in your hand has [Quick-Draw]. (It gains [Reaction]. When you play it, attach it to a unit you control.)</p>",
+"plain":"[Deflect] (Opponents must pay Any Rune to choose me with a spell or ability.)\nEach Equipment in your hand has [Quick-Draw]. (It gains [Reaction]. When you play it, attach it to a unit you control.)",
+"flavour":"“Fighting words! My favorite kind.”"
+},
+"set":{
+"set_id":"SFD",
+"label":"Spiritforged"
+},
+"media":{
+"image_url":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/1d2eae793e415c5f53d7b11c335b5f0ed08c2086-744x1039.png?accountingTag=RB",
+"artist":"League Splash Team",
+"accessibility_text":"Riftbound Unit: Jax, Unmatched. [Deflect] (Opponents must pay [A] to choose me with a spell or ability.)\nEach Equipment in your hand has [Quick-Draw]. (It gains [Reaction]. When you play it, attach it to a unit you control.)"
+},
+"tags":[
+"Jax",
+"Icathia"
+],
+"orientation":"portrait",
+"metadata":{
+"clean_name":"Jax Unmatched Alternate Art",
+"updated_on":"2026-12-08T16:47:38Z",
+"alternate_art":true,
+"overnumbered":false,
+"signature":false
+},
+"new":false,
+"unreleased":false
+},
+{
 "id":"sfd-055-221",
 "name":"Needlessly Large Yordle",
 "riftbound_id":"sfd-055-221",
@@ -24386,55 +24435,6 @@
 "clean_name":"Jax Unrelenting",
 "updated_on":"2026-11-12T13:49:12Z",
 "alternate_art":false,
-"overnumbered":false,
-"signature":false
-},
-"new":false,
-"unreleased":false
-},
-{
-"id":"sfd-119a-221",
-"name":"Jax - Unrelenting (Alternate Art)",
-"riftbound_id":"sfd-119a-221",
-"public_code":"SFD-119a/221",
-"collector_number":119,
-"attributes":{
-"energy":4,
-"might":3,
-"power":1,
-"might_bonus":null
-},
-"classification":{
-"type":"Unit",
-"supertype":"Champion",
-"rarity":"Showcase",
-"domain":[
-"Body"
-]
-},
-"text":{
-"rich":"<p>[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for :rb_rune_rainbow: less, even if it's already attached.)<br />When you attach an Equipment to me, you may pay :rb_energy_1: to draw 1.</p>",
-"plain":"[Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for Any Rune less, even if it's already attached.)\nWhen you attach an Equipment to me, you may pay 1 Energy to draw 1.",
-"flavour":null
-},
-"set":{
-"set_id":"SFD",
-"label":"Spiritforged"
-},
-"media":{
-"image_url":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/a5796125bdb0af8ceb60cd0c5c273c6417e0f7da-744x1039.png?accountingTag=RB",
-"artist":"League Splash Team",
-"accessibility_text":"Riftbound Unit: Jax, Unrelenting. [Weaponmaster] (When you play me, you may [Equip] one of your Equipment to me for [A] less, even if it's already attached.)\nWhen you attach an Equipment to me, you may pay [1] to draw 1."
-},
-"tags":[
-"Jax",
-"Icathia"
-],
-"orientation":"portrait",
-"metadata":{
-"clean_name":"Jax Unrelenting Alternate Art",
-"updated_on":"2026-10-15T09:59:47Z",
-"alternate_art":true,
 "overnumbered":false,
 "signature":false
 },
