@@ -18970,7 +18970,7 @@
 },
 "media":{
 "image_url":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/8fa3f1fe63392c4744152d98ff781497a4d17b74-744x1039.png?accountingTag=RB",
-"artist":"League Splash Team",
+"artist":"Six More Vodka",
 "accessibility_text":"Riftbound Unit: Draven, Vanquisher. When I win a combat, play a Gold gear token exhausted.\nWhen I attack or defend, you may pay [C]. If you do, give me +2 [S] this turn."
 },
 "tags":[
@@ -18980,7 +18980,7 @@
 "orientation":"portrait",
 "metadata":{
 "clean_name":"Draven Vanquisher",
-"updated_on":"2026-12-07T17:05:56Z",
+"updated_on":"2026-12-17T11:43:29Z",
 "alternate_art":false,
 "overnumbered":false,
 "signature":false
@@ -40210,7 +40210,7 @@
 },
 "media":{
 "image_url":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/14a9712798a0b13bfa29ed841f171a21e7fdf035-744x1039.png?accountingTag=RB",
-"artist":"Six More Vodka",
+"artist":"League Splash Team",
 "accessibility_text":"Riftbound Unit: Pyke, Returned. [Hidden]\n[Backline]\nOnce each turn, when an enemy unit dies while I'm at a battlefield, play a Gold gear token exhausted."
 },
 "tags":[
@@ -40220,7 +40220,7 @@
 "orientation":"portrait",
 "metadata":{
 "clean_name":"Pyke Returned Alternate Art",
-"updated_on":"2026-10-28T11:23:05Z",
+"updated_on":"2026-12-17T11:43:29Z",
 "alternate_art":true,
 "overnumbered":false,
 "signature":false
@@ -46571,7 +46571,7 @@
 },
 "media":{
 "image_url":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b9778ec229e052268ea66213ca2dbf60612b2862-744x1039.png?accountingTag=RB",
-"artist":"Envar Studio",
+"artist":"Wild Rift Splash Team",
 "accessibility_text":"Riftbound Unit: Lux, Crownguard. [T]: [Reaction] — [Add] [2]. Spend this Energy only to play spells."
 },
 "tags":[
@@ -46580,7 +46580,7 @@
 "orientation":"portrait",
 "metadata":{
 "clean_name":"Lux Crownguard",
-"updated_on":"2026-10-09T10:04:12Z",
+"updated_on":"2026-12-17T11:43:29Z",
 "alternate_art":false,
 "overnumbered":false,
 "signature":false
@@ -47382,7 +47382,7 @@
 },
 "media":{
 "image_url":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/92d8ad4bc4724da89f32348f290600f632f24e9e-744x1039.png?accountingTag=RB",
-"artist":"Wild Rift Splash Team",
+"artist":"League Splash Team",
 "accessibility_text":"Riftbound Unit: Akali, Deadly Weapon. [Empower] [2][C]\nWhen I move, you may deal 1 to a unit at a battlefield I moved to or from. If I'm [Empowered], deal 2 instead.\n[Empowered][>] I have +1 [S].."
 },
 "tags":[
@@ -47391,7 +47391,7 @@
 "orientation":"portrait",
 "metadata":{
 "clean_name":"Akali Deadly Weapon Alternate Art",
-"updated_on":"2026-10-09T10:08:11Z",
+"updated_on":"2026-12-17T11:43:29Z",
 "alternate_art":true,
 "overnumbered":false,
 "signature":false
@@ -52448,7 +52448,7 @@
 },
 "media":{
 "image_url":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/2453848e7069e994498c828d72c33df6905f38e5-744x1039.png?accountingTag=RB",
-"artist":"Six More Vodka",
+"artist":"Envar Studio",
 "accessibility_text":"Riftbound Unit: Kharox. [Empower] [6][C][C] ([6][C][C]: Empower me. Use only if not Empowered.)\nWhen I become [Empowered], choose an opponent. They [Burn 3]. Then you may do this: Choose a unit in their trash and play it, ignoring its cost. (To Burn 3, they put the top 3 cards of their Main Deck into their trash.)"
 },
 "tags":[
@@ -52458,7 +52458,7 @@
 "orientation":"portrait",
 "metadata":{
 "clean_name":"Kharox",
-"updated_on":"2026-10-09T10:04:12Z",
+"updated_on":"2026-12-17T11:43:29Z",
 "alternate_art":false,
 "overnumbered":false,
 "signature":false
@@ -56795,7 +56795,7 @@
 },
 "media":{
 "image_url":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/f56cf2a3755318e1dc6afd01736f2a4d759cd4a1-744x1039.png?accountingTag=RB",
-"artist":"Envar Studio",
+"artist":"Minji Kim",
 "accessibility_text":"Riftbound Legend: Soul's Reflection. When you empower something else, empower me.\nDisempower me, [T]: Give a unit at a battlefield -2 [S] this turn."
 },
 "tags":[
@@ -56804,7 +56804,7 @@
 "orientation":"portrait",
 "metadata":{
 "clean_name":"Mel Souls Reflection Overnumbered",
-"updated_on":"2026-10-09T10:04:12Z",
+"updated_on":"2026-12-17T11:43:29Z",
 "alternate_art":false,
 "overnumbered":true,
 "signature":false
@@ -56844,7 +56844,7 @@
 },
 "media":{
 "image_url":"https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/174a22326c894454cb5878f4ce3603d43f9e599f-744x1040.png?accountingTag=RB",
-"artist":"Envar Studio",
+"artist":"Minji Kim",
 "accessibility_text":"Riftbound Legend: Soul's Reflection. When you empower something else, empower me.\nDisempower me, [T]: Give a unit at a battlefield -2 [S] this turn."
 },
 "tags":[
@@ -56853,7 +56853,7 @@
 "orientation":"portrait",
 "metadata":{
 "clean_name":"Mel Souls Reflection Signature",
-"updated_on":"2026-10-09T10:04:12Z",
+"updated_on":"2026-12-17T11:43:29Z",
 "alternate_art":false,
 "overnumbered":false,
 "signature":true
